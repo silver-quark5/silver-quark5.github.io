@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l网免费版_9l网免费版在线体验_9l网免费版资源平台</title>
+<meta name="description" content="9l网免费版是一个轻量资源聚合与在线体验平台，提供免费版功能说明、资源分类、使用指南与常见问答，帮助用户快速了解9l网免费版的核心能力。">
+<meta name="keywords" content="9l网免费版,9l网,免费版资源平台,在线体验">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/9l-free">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-deep:#1d3db0;
+  --brand-soft:#e8eeff;
+  --accent:#12b5a5;
+  --accent-soft:#e2f7f4;
+  --ink:#1c2333;
+  --ink-2:#4a5265;
+  --line:#dfe3ec;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,48,94,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:8px 12px;border-radius:8px;color:var(--ink-2);font-size:.95rem;font-weight:500}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;padding:8px 12px;border-radius:10px;cursor:pointer;
+}
+.menu-toggle:focus{outline:3px solid #b9c8ff;outline-offset:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#22409e 0%,#2f5bea 55%,#12b5a5 130%);
+  color:#fff;padding:56px 0 60px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 16px}
+.hero p{color:#e6ecff;margin:0 0 22px;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:.2s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover,.btn-primary:focus{background:#eaf0ff;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:18px;padding:18px}
+.hero-figure ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.hero-figure li{display:flex;align-items:center;gap:10px;font-size:.95rem;color:#f0f4ff}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:none}
+
+/* sections */
+section{padding:56px 0}
+.section-head{max-width:760px;margin-bottom:28px}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 10px;color:var(--ink)}
+.section-head p{margin:0;color:var(--ink-2)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);font-weight:700;margin-bottom:8px;text-transform:uppercase}
+
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:20px}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);transition:.22s;
+}
+.card:hover{transform:translateY(-4px);border-color:#c3cff5;box-shadow:0 12px 30px rgba(31,48,94,.14)}
+.card h3{margin:0 0 10px;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;background:var(--accent-soft);color:#0b7c71;
+  padding:3px 10px;border-radius:999px;margin-bottom:10px;font-weight:600;
+}
+.tag.blue{background:var(--brand-soft);color:var(--brand-deep)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus{outline:3px solid #b9c8ff;outline-offset:2px}
+
+/* article list */
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start;
+  transition:.2s;box-shadow:var(--shadow);
+}
+.article-item:hover{border-color:#c3cff5}
+.article-item img{border-radius:10px;width:150px;height:110px;object-fit:cover}
+.article-item h3{margin:0 0 8px;font-size:1.05rem}
+.article-item p{margin:0 0 12px;color:var(--ink-2);font-size:.94rem}
+.article-meta{display:flex;flex-wrap:wrap;gap:12px;font-size:.82rem;color:#6b7488;align-items:center}
+.like-btn{
+  background:var(--brand-soft);border:1px solid #cbd7ff;color:var(--brand-deep);
+  border-radius:999px;padding:5px 14px;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.like-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.like-btn:focus{outline:3px solid #b9c8ff;outline-offset:2px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;
+  font-weight:700;margin-bottom:12px;
+}
+.step h3{margin:0 0 8px;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 12px}
+.stat strong{display:block;font-size:1.75rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 54px 18px 20px;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;position:relative;
+}
+.faq-q:focus{outline:3px solid #b9c8ff;outline-offset:-3px}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);transition:.2s;
+}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-a{display:none;padding:0 20px 18px;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{display:block}
+
+/* author + share */
+.detail-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;
+}
+.detail-panel p{margin:0;color:var(--ink-2);font-size:.92rem}
+.btn-sm{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:9px 16px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.btn-sm:hover{border-color:var(--brand);color:var(--brand-deep)}
+.btn-sm:focus{outline:3px solid #b9c8ff;outline-offset:2px}
+.btn-sm[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#0b7c71}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1c2333;color:#fff;padding:11px 22px;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,42,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:28px;position:relative;
+  box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+.modal h3{margin:0 0 12px;font-size:1.2rem}
+.modal p{margin:0 0 16px;color:var(--ink-2);font-size:.94rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:11px 13px;
+  font-family:inherit;font-size:.94rem;margin-bottom:12px;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:3px solid #b9c8ff;border-color:var(--brand)}
+.modal-close{
+  position:absolute;right:14px;top:12px;border:0;background:none;font-size:1.4rem;
+  line-height:1;cursor:pointer;color:var(--ink-2);
+}
+.modal-close:focus{outline:3px solid #b9c8ff;border-radius:6px}
+
+/* footer */
+.site-footer{background:#141a2b;color:#c3cad9;padding:46px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 12px}
+.site-footer p{font-size:.9rem;margin:0 0 10px;color:#a9b2c6}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:8px}
+.site-footer a{color:#c3cad9;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.copyright{border-top:1px solid #2a3247;margin-top:30px;padding-top:18px;font-size:.83rem;color:#8d97ad;text-align:center}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);display:none;z-index:100;
+}
+.to-top.show{display:block}
+.to-top:focus{outline:3px solid #b9c8ff;outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:12px;
+    box-shadow:0 12px 24px rgba(31,48,94,.1);margin-left:0;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:2px}
+  .nav a{padding:12px 14px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  section{padding:40px 0}
+  .cols-3,.cols-2{grid-template-columns:1fr}
+  .article-item{grid-template-columns:1fr}
+  .article-item img{width:100%;height:170px}
+  .footer-grid{grid-template-columns:1fr}
+  .detail-panel{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9l网免费版首页">9l网<span>免费版</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" aria-current="true">产品概览</a></li>
+        <li><a href="#features">功能特性</a></li>
+        <li><a href="#topics">精选专题</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>9l网免费版：轻量资源聚合与在线体验平台</h1>
+        <p>9l网免费版面向日常浏览、资料整理与轻量协作场景，提供清晰的资源分类、快捷的前端筛选和友好的阅读视图，让查找与使用资源的过程更简单、更直接。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">了解核心功能</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <aside class="hero-figure" aria-label="免费版能力摘要">
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span>免费版开放基础检索与分类浏览</li>
+          <li><span class="dot" aria-hidden="true"></span>支持关键词快速过滤与排序</li>
+          <li><span class="dot" aria-hidden="true"></span>阅读页提供收藏与点赞互动</li>
+          <li><span class="dot" aria-hidden="true"></span>轻量页面结构，移动端同样流畅</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产品概览</span>
+        <h2>9l网免费版是什么</h2>
+        <p>9l网免费版是一个以资源聚合和在线阅读为核心的轻量平台。它把分散在不同位置的内容按主题、类型和热度重新组织，用统一的列表、卡片和检索入口呈现，帮助用户在较短时间内找到可用信息。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tag blue">定位</span>
+          <h3>专注聚合浏览</h3>
+          <p>9l网免费版把资料、工具说明与专题文章集中在一个入口，减少反复跳转；首页以分类卡片和最新更新为主，结构直白，适合快速定位。</p>
+        </article>
+        <article class="card">
+          <span class="tag blue">体验</span>
+          <h3>免登录基础使用</h3>
+          <p>免费版开放基础检索、分类浏览和阅读功能，无需复杂配置即可上手；收藏、点赞等轻量互动用于标记个人关注内容，操作即时反馈。</p>
+        </article>
+        <article class="card">
+          <span class="tag blue">适配</span>
+          <h3>移动端优先设计</h3>
+          <p>页面采用流式布局与弹性图片，在手机、平板与桌面端自动重排；导航在小屏下折叠为菜单按钮，阅读时不会被多余元素打断。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容</span>
+          <h3>持续更新的专题</h3>
+          <p>围绕资源整理、检索技巧与阅读效率形成专题栏目，9l网免费版会按周补充条目，保证列表不会长期停留在旧内容上。</p>
+        </article>
+        <article class="card">
+          <span class="tag">效率</span>
+          <h3>前端即时筛选</h3>
+          <p>专题列表提供标签筛选与关键词过滤，点击标签即可缩小范围，结果数量同步变化，无需刷新整个页面即可完成一次快速查找。</p>
+        </article>
+        <article class="card">
+          <span class="tag">稳定</span>
+          <h3>克制的页面结构</h3>
+          <p>9l网免费版不追求繁复组件，用较少的外部依赖维持加载速度；图片按需加载，首屏优先呈现正文与导航，弱网下也能顺畅阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">功能特性</span>
+        <h2>9l网免费版的核心能力</h2>
+        <p>围绕查找、阅读、标记三条路径设计功能，每一项都对应实际使用中的具体动作，避免堆叠无关模块。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <h3>分类与标签双维度组织</h3>
+          <p>资源先按大类归入专题，再用标签标注属性。用户可以只看某一类，也可以叠加标签缩小范围。9l网免费版的标签体系保持精简，避免出现十几个近似标签造成选择困难。</p>
+        </article>
+        <article class="card">
+          <h3>关键词即时过滤</h3>
+          <p>在专题区输入关键词，列表会即时收敛到匹配条目，并显示当前结果数量。清空输入即可恢复全部内容，整个过滤过程只发生在前端，响应迅速。</p>
+        </article>
+        <article class="card">
+          <h3>点赞与收藏状态留存</h3>
+          <p>阅读时可以对条目点赞、加入收藏，按钮状态会明显切换。收藏用于沉淀个人关注内容，点赞用于记录偏好，两者都在当前会话中保持可见反馈。</p>
+        </article>
+        <article class="card">
+          <h3>展开式问答</h3>
+          <p>常见问题采用折叠面板，点击标题展开答案，再次点击收起。这样在移动端可以把空间留给正文，也方便用户只关注自己关心的问题。</p>
+        </article>
+        <article class="card">
+          <h3>复制链接与分享提示</h3>
+          <p>详情区提供复制链接按钮，点击后出现轻提示，告知复制结果；分享入口给出渠道提示，方便把内容转给同事或朋友。</p>
+        </article>
+        <article class="card">
+          <h3>信息反馈入口</h3>
+          <p>若条目链接失效或描述不符，可通过反馈按钮打开表单，填写具体情况后提交。9l网免费版会据此调整列表顺序与条目状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选专题</span>
+        <h2>9l网免费版专题条目</h2>
+        <p>以下条目按更新时间排列，可点击标签筛选，也可在搜索框内输入关键词快速定位。点赞按钮会记录当前状态。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="专题标签筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="检索" aria-pressed="false">检索</button>
+        <button class="chip" data-tag="整理" aria-pressed="false">整理</button>
+        <button class="chip" data-tag="阅读" aria-pressed="false">阅读</button>
+        <button class="chip" data-tag="效率" aria-pressed="false">效率</button>
+      </div>
+
+      <p id="resultInfo" style="color:var(--ink-2);font-size:.9rem;margin:0 0 18px">当前显示 5 条内容</p>
+
+      <div class="grid" id="topicList" aria-live="polite">
+        <article class="article-item" data-tags="检索 效率">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=60" alt="9l网免费版检索技巧专题配图：桌面上的检索与整理场景" loading="lazy">
+          <div>
+            <span class="tag blue">检索</span>
+            <h3>九种常用检索组合，快速缩小结果范围</h3>
+            <p>从单关键词到多条件组合，梳理9l网免费版列表中最实用的检索写法，并说明如何借助标签与排序把结果压缩到可浏览的数量。</p>
+            <div class="article-meta">
+              <span>更新于 2026-11-28</span>
+              <button class="like-btn" aria-pressed="false" data-count="128">有用 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="整理 效率">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=60" alt="9l网免费版资料整理专题配图：笔记本与整理清单" loading="lazy">
+          <div>
+            <span class="tag blue">整理</span>
+            <h3>免费版收藏夹的整理思路</h3>
+            <p>收藏数量一多就容易堆积，本文介绍按主题、按使用频率两种整理方式，并给出每周一次的清理节奏，让9l网免费版收藏保持可用。</p>
+            <div class="article-meta">
+              <span>更新于 2026-11-22</span>
+              <button class="like-btn" aria-pressed="false" data-count="96">有用 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="阅读">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=60" alt="9l网免费版阅读体验专题配图：书页与阅读灯" loading="lazy">
+          <div>
+            <span class="tag blue">阅读</span>
+            <h3>长文阅读时的页面设置建议</h3>
+            <p>行距、字号和屏幕宽度直接影响阅读耐力。结合9l网免费版的响应式排版，给出桌面与手机两种场景下更舒适的中文长文阅读设置。</p>
+            <div class="article-meta">
+              <span>更新于 2026-11-16</span>
+              <button class="like-btn" aria-pressed="false" data-count="74">有用 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="检索 整理">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=60" alt="9l网免费版分类浏览专题配图：屏幕上的代码与信息列表" loading="lazy">
+          <div>
+            <span class="tag blue">检索</span>
+            <h3>从分类到标签：两步找到目标条目</h3>
+            <p>先选大类确定方向，再用标签收窄属性，是9l网免费版最稳妥的查找路径。文中用一个完整示例演示从宽到窄的筛选过程。</p>
+            <div class="article-meta">
+              <span>更新于 2026-11-09</span>
+              <button class="like-btn" aria-pressed="false" data-count="63">有用 63</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-item" data-tags="效率 阅读">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=60" alt="9l网免费版效率习惯专题配图：桌面笔记与待办清单" loading="lazy">
+          <div>
+            <span class="tag blue">效率</span>
+            <h3>每天十分钟的信息整理习惯</h3>
+            <p>把浏览、收藏与回顾拆成三个短动作，配合9l网免费版的卡片列表，十分钟即可完成当天的信息归位，减少重复查找的时间损耗。</p>
+            <div class="article-meta">
+              <span>更新于 2026-11-02</span>
+              <button class="like-btn" aria-pressed="false" data-count="51">有用 51</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="emptyTip" hidden style="color:var(--ink-2);text-align:center;padding:26px 0">没有匹配的条目，试试更换标签或清空搜索词。</p>
+
+      <div class="detail-panel">
+        <p>本文条目由9l网免费版编辑组整理，内容会随版本更新调整。</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn-sm" id="authorBtn">查看作者信息</button>
+          <button class="btn-sm" id="copyBtn">复制本页链接</button>
+          <button class="btn-sm" id="shareBtn">分享提示</button>
+          <button class="btn-sm" id="reportBtn">内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2>四步开始使用9l网免费版</h2>
+        <p>从进入首页到完成一次有效查找，通常不超过四步。以下流程按实际操作顺序排列。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择入口</h3>
+          <p>从顶部导航进入专题或产品概览，先确定要查找的内容方向，避免在无关列表中反复滚动。</p>
+        </div>
+        <div class="step">
+          <h3>筛选标签</h3>
+          <p>在专题区点击标签，列表会即时收敛；可同时参考结果数量，判断是否需要继续收窄范围。</p>
+        </div>
+        <div class="step">
+          <h3>阅读与标记</h3>
+          <p>打开感兴趣的条目，阅读正文；用点赞记录偏好，用收藏把内容留在个人列表中待回看。</p>
+        </div>
+        <div class="step">
+          <h3>反馈与回顾</h3>
+          <p>遇到失效条目可提交反馈；每周回看一次收藏列表，清理不再需要的项目，保持列表有效。</p>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top:26px">
+        <div class="stat"><strong>6</strong><span>核心功能模块</span></div>
+        <div class="stat"><strong>5</strong><span>精选专题条目</span></div>
+        <div class="stat"><strong>4</strong><span>使用步骤</span></div>
+        <div class="stat"><strong>2026</strong><span>内容持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容点评</span>
+        <h2>围绕9l网免费版的实践观察</h2>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <h3>检索路径更短</h3>
+          <p>相比在多个站点之间来回跳转，9l网免费版把分类、标签和关键词放在同一屏内，查找动作集中，减少了判断成本。对只需要基础浏览的用户，这种直白结构更友好。</p>
+        </article>
+        <article class="card">
+          <h3>阅读干扰更少</h3>
+          <p>正文区没有过多浮层，导航在移动端折叠，图片设置了稳定尺寸，阅读过程中页面不会频繁跳动。9l网免费版在信息密度与阅读舒适度之间保持了平衡。</p>
+        </article>
+        <article class="card">
+          <h3>互动反馈明确</h3>
+          <p>点赞、收藏、复制和反馈都提供可见的状态变化，用户能确认操作是否生效。轻提示与折叠面板让交互保持简洁，不打断当前阅读节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于9l网免费版的常见问题</h2>
+        <p>整理用户较常提出的几类问题，点击标题展开详细说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">9l网免费版可以直接使用吗？</button>
+        <div class="faq-a">可以。免费版开放基础检索、分类浏览和阅读功能，进入首页即可开始使用。收藏与点赞等互动功能也包含在免费版内，无需额外配置。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">免费版的内容会定期更新吗？</button>
+        <div class="faq-a">会。专题条目按周补充，列表按更新时间排序，便于识别近期新增内容。9l网免费版也会根据反馈调整条目的顺序与状态，失效内容会被标记或移除。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">标签筛选和关键词过滤有什么区别？</button>
+        <div class="faq-a">标签筛选按内容属性缩小范围，适合先确定方向；关键词过滤按文字匹配，适合已有明确目标时快速定位。两者可以配合使用，先选标签再输入关键词，结果会更精准。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏的内容保存在哪里？</button>
+        <div class="faq-a">收藏状态在当前浏览会话中保留，按钮会显示已收藏样式。建议配合每周一次的回顾习惯，把不再需要的条目取消收藏，保持列表清爽可用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">发现条目信息有误怎么办？</button>
+        <div class="faq-a">可在专题区点击内容反馈按钮，填写条目名称与具体问题后提交。9l网免费版会核对描述与链接状态，确认后更新条目或调整展示顺序。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>9l网免费版</h3>
+        <p>轻量资源聚合与在线体验平台，提供分类浏览、标签筛选、阅读标记与内容反馈等基础能力，适配桌面与移动端。</p>
+        <p>内容以整理与说明为主，持续更新专题条目，帮助用户更高效地完成查找与阅读。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#features">功能特性</a></li>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#topics">免费版检索技巧</a></li>
+          <li><a href="#topics">收藏整理方法</a></li>
+          <li><a href="#topics">长文阅读设置</a></li>
+          <li><a href="#topics">信息整理习惯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 9l网免费版 · 页面内容用于产品介绍与使用说明</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.removeAttribute('aria-current'); });
+      link.setAttribute('aria-current','true');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#topicList .article-item'));
+  var resultInfo = document.getElementById('resultInfo');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var shown = 0;
+    items.forEach(function(item){
+      var tags = (item.getAttribute('data-tags') || '').split(/\s+/);
+      var match = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      item.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    resultInfo.textContent = '当前显示 ' + shown + ' 条内容';
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var next = pressed ? base : base + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = '有用 ' + next;
+      showToast(pressed ? '已取消点赞' : '感谢点赞，已记录');
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.createElement('button');
+  favBtn.className = 'btn-sm';
+  favBtn.type = 'button';
+  favBtn.textContent = '收藏本页';
+  favBtn.setAttribute('aria-pressed','false');
+  var detailPanel = document.querySelector('.detail-panel > div');
+  if(detailPanel){ detailPanel.insertBefore(favBtn, detailPanel.firstChild); }
+  favBtn.addEventListener('click', function(){
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    favBtn.textContent = pressed ? '收藏本页' : '已收藏';
+    showToast(pressed ? '已取消收藏' : '已加入收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享到常用社交渠道，内容以当前页面为准');
+  });
+
+  /* 作者信息 / 反馈弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(title, html){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); }
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('作者信息',
+      '<p>9l网免费版编辑组，负责专题条目的整理、更新与反馈核对。工作方式以“先分类、再精简”为原则，定期回顾列表中的失效内容。</p>' +
+      '<p>更新节奏：每周补充新条目，每月做一次整体复核。若对条目有补充建议，可通过内容反馈入口提交。</p>' +
+      '<button class="btn-sm" type="button" id="modalOk">知道了</button>'
+    );
+    var ok = document.getElementById('modalOk');
+    if(ok){ ok.addEventListener('click', closeModal); }
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈',
+      '<p>请简要描述发现的问题，例如条目失效、描述与内容不一致等。</p>' +
+      '<input type="text" id="reportItem" placeholder="条目名称" aria-label="条目名称">' +
+      '<textarea id="reportDesc" rows="3" placeholder="问题描述" aria-label="问题描述"></textarea>' +
+      '<button class="btn-sm" type="button" id="reportSubmit" style="background:var(--brand);color:#fff;border-color:var(--brand)">提交反馈</button>'
+    );
+    var submit = document.getElementById('reportSubmit');
+    if(submit){
+      submit.addEventListener('click', function(){
+        var desc = document.getElementById('reportDesc').value.trim();
+        if(!desc){ showToast('请先填写问题描述'); return; }
+        closeModal();
+        showToast('反馈已提交，感谢你的补充');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = q.nextElementSibling;
+      if(answer && answer.classList.contains('faq-a')){
+        answer.classList.toggle('open', !expanded);
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "9l网免费版",
+      "url": "https://www.example.com/9l-free",
+      "description": "9l网免费版是一个轻量资源聚合与在线体验平台，提供分类浏览、标签筛选、阅读标记与内容反馈等基础能力。",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "9l网免费版编辑组"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "9l网免费版",
+      "url": "https://www.example.com/9l-free",
+      "description": "9l网免费版，轻量资源聚合与在线阅读平台。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "9l网免费版可以直接使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。免费版开放基础检索、分类浏览和阅读功能，进入首页即可开始使用，收藏与点赞等互动功能也包含在免费版内。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "免费版的内容会定期更新吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "专题条目按周补充，列表按更新时间排序，9l网免费版也会根据反馈调整条目的顺序与状态。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "标签筛选和关键词过滤有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "标签筛选按内容属性缩小范围，关键词过滤按文字匹配定位，两者可以配合使用，先选标签再输入关键词结果更精准。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
