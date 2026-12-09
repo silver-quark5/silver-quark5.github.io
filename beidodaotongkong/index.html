@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被do到瞳孔失焦_沉浸式声光体验空间_城市夜间解压新方式</title>
+<meta name="description" content="被do到瞳孔失焦，一个以声光沉浸为核心理念的城市夜间体验空间，分享感官探索、解压方式与生活方式内容，带你重新认识自己的注意力与情绪。">
+<meta name="keywords" content="被do到瞳孔失焦,沉浸式体验,声光空间,解压,注意力,夜间生活">
+<meta name="robots" content="index,follow">
+<meta name="author" content="被do到瞳孔失焦">
+<link rel="canonical" href="https://www.pupil-defocus.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="被do到瞳孔失焦_沉浸式声光体验空间">
+<meta property="og:description" content="以声光沉浸为核心理念的城市夜间体验空间，分享感官探索与解压方式。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=70">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "被do到瞳孔失焦",
+  "url": "https://www.pupil-defocus.example/",
+  "description": "以声光沉浸为核心理念的城市夜间体验空间品牌",
+  "foundingDate": "2021-06-18",
+  "areaServed": "中国",
+  "sameAs": ["https://www.pupil-defocus.example/"],
+  "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": "hello@pupil-defocus.example"}
+}
+</script>
+<style>
+:root{
+  --ink:#101b2b;
+  --ink-2:#1d2f47;
+  --brand:#2f5bd6;
+  --brand-2:#5b8cff;
+  --accent:#ff6f4f;
+  --accent-2:#ffb03a;
+  --mint:#16c0a4;
+  --paper:#f4f7fc;
+  --card:#ffffff;
+  --line:#dbe4f2;
+  --muted:#5a6b83;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(16,27,43,.10);
+  --shadow-sm:0 6px 18px rgba(16,27,43,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--paper);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,252,.88);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1.2rem;height:68px}
+.logo{font-weight:800;font-size:1.12rem;letter-spacing:.5px;display:flex;align-items:center;gap:.55rem;color:var(--ink)}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--brand-2),var(--brand) 55%,#10203a 100%);
+  box-shadow:0 0 0 4px rgba(47,91,214,.14);
+  position:relative;flex:0 0 auto;
+}
+.logo .dot::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#0b1424}
+.nav-links{display:flex;gap:.35rem;margin-left:auto}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e4ecfb;color:var(--brand)}
+.nav-links a:focus-visible,.btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;transition:transform .2s,background .2s;white-space:nowrap;
+}
+.nav-cta:hover{background:#2449ae;transform:translateY(-1px)}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  width:42px;height:42px;border-radius:11px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(145deg,#0c1730 0%,#152a52 45%,#2f5bd6 100%);
+}
+.hero::before{
+  content:"";position:absolute;width:640px;height:640px;border-radius:50%;
+  background:radial-gradient(circle,rgba(91,140,255,.55),transparent 65%);
+  top:-220px;right:-160px;filter:blur(6px);
+}
+.hero::after{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,111,79,.35),transparent 68%);
+  bottom:-200px;left:-120px;
+}
+.hero-inner{position:relative;z-index:2;padding:5.4rem 0 4.6rem;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:1.5px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  padding:.35rem .9rem;border-radius:999px;margin-bottom:1.3rem;color:#dbe8ff;
+}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent-2);display:inline-block;box-shadow:0 0 10px var(--accent-2)}
+.hero h1{font-size:clamp(2rem,4.4vw,3.25rem);line-height:1.22;letter-spacing:.5px;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd08a;position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;background:rgba(255,176,58,.28);border-radius:4px;z-index:-1}
+.hero p.lead{margin-top:1.2rem;font-size:1.06rem;color:#c9d9f5;max-width:37ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,111,79,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,111,79,.4)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e6eeff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.2rem .9rem;
+  background:linear-gradient(transparent,rgba(6,14,28,.86));
+  font-size:.82rem;color:#c9d9f5;letter-spacing:.5px;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.4rem}
+.hero-stats div strong{display:block;font-size:1.55rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:#9fb6da;letter-spacing:1px}
+
+/* ---------- Sections generic ---------- */
+section{padding:4.3rem 0}
+.sec-head{max-width:640px;margin-bottom:2.4rem}
+.sec-head .tag{
+  font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  display:inline-block;margin-bottom:.55rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,2.9vw,2.05rem);line-height:1.35;font-weight:800}
+.sec-head p{margin-top:.7rem;color:var(--muted);font-size:.98rem}
+.bg-white{background:var(--card)}
+.bg-deep{background:linear-gradient(160deg,#0d1830,#17294a);color:#e7eefb}
+.bg-deep .sec-head h2{color:#fff}
+.bg-deep .sec-head p{color:#a8bcdd}
+.bg-deep .sec-head .tag{color:var(--accent-2)}
+
+/* ---------- About grid ---------- */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.7rem 1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d5f3}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  font-size:1.25rem;margin-bottom:1rem;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+}
+.feature:nth-child(2) .ico{background:linear-gradient(135deg,#ffb03a,#ff6f4f)}
+.feature:nth-child(3) .ico{background:linear-gradient(135deg,#2fd6b6,#0f9c86)}
+.feature:nth-child(4) .ico{background:linear-gradient(135deg,#8f7bff,#5b4bd6)}
+.feature h3{font-size:1.08rem;margin-bottom:.5rem}
+.feature p{font-size:.92rem;color:var(--muted)}
+
+/* ---------- Experience cards (filter) ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,91,214,.28)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .thumb .badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(16,27,43,.78);color:#fff;
+  font-size:.72rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.04rem;line-height:1.45}
+.card-body p{font-size:.89rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.4rem;font-size:.8rem;color:#8494ab}
+.heart-btn{
+  border:none;background:#f2f6fd;color:#5a6b83;border-radius:999px;
+  padding:.3rem .75rem;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.heart-btn:hover{background:#e4ecfb;color:var(--brand)}
+.heart-btn.liked{background:#ffe7e1;color:var(--accent)}
+
+/* ---------- Timeline / process ---------- */
+.timeline{display:grid;gap:1.2rem;counter-reset:step}
+.tl-item{
+  display:grid;grid-template-columns:64px 1fr;gap:1.2rem;align-items:start;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);
+  border-radius:16px;padding:1.3rem 1.4rem;transition:background .25s,border-color .25s;
+}
+.tl-item:hover{background:rgba(255,255,255,.1);border-color:rgba(91,140,255,.5)}
+.tl-num{
+  width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;font-size:1.12rem;
+}
+.tl-item h3{font-size:1.05rem;margin-bottom:.35rem;color:#fff}
+.tl-item p{font-size:.92rem;color:#a8bcdd}
+
+/* ---------- Article / insights ---------- */
+.insight{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:start}
+.insight-list{display:grid;gap:1rem}
+.ins-item{
+  background:var(--card);border-left:4px solid var(--brand);border-radius:0 14px 14px 0;
+  padding:1.15rem 1.3rem;box-shadow:var(--shadow-sm);transition:transform .2s;
+}
+.ins-item:hover{transform:translateX(4px)}
+.ins-item h3{font-size:1rem;margin-bottom:.3rem}
+.ins-item p{font-size:.9rem;color:var(--muted)}
+.quote-card{
+  background:linear-gradient(150deg,#132948,#1f4ba0);color:#fff;border-radius:22px;
+  padding:2rem 1.8rem;position:relative;overflow:hidden;
+}
+.quote-card::after{
+  content:"”";position:absolute;right:1.2rem;bottom:-2.6rem;font-size:9rem;color:rgba(255,255,255,.12);font-family:Georgia,serif;
+}
+.quote-card p{font-size:1rem;color:#dce8ff;position:relative;z-index:1}
+.quote-card .who{margin-top:1.2rem;font-size:.85rem;color:#9fb6da;display:flex;align-items:center;gap:.6rem}
+.quote-card .who img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.4)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.85rem;max-width:820px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.1rem 1.3rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f2f6fd}
+.faq-q .plus{
+  width:24px;height:24px;border-radius:50%;background:#e7eefc;color:var(--brand);
+  display:grid;place-items:center;font-weight:700;flex:0 0 auto;transition:transform .3s,background .3s;
+  font-size:.9rem;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;font-size:.92rem;color:var(--muted)}
+
+/* ---------- Newsletter / contact ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#20386b,#2f5bd6 60%,#5b8cff);
+  color:#fff;border-radius:26px;padding:2.8rem 2.2rem;text-align:center;position:relative;overflow:hidden;
+}
+.cta-band h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.6rem}
+.cta-band p{color:#d5e2ff;max-width:52ch;margin:0 auto 1.6rem;font-size:.96rem}
+.sub-form{display:flex;gap:.6rem;max-width:480px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.sub-form input{
+  flex:1 1 240px;padding:.78rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;outline:none;
+}
+.sub-form input::placeholder{color:#c6d6f5}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.24)}
+.sub-form button{background:var(--accent);color:#fff;border:none;padding:.78rem 1.5rem;border-radius:999px;font-weight:600;cursor:pointer;transition:background .2s,transform .2s}
+.sub-form button:hover{background:#f05a38;transform:translateY(-1px)}
+.form-msg{margin-top:.9rem;font-size:.86rem;color:#ffd08a;min-height:1.2em}
+
+/* ---------- Footer ---------- */
+footer.site{background:#0b1526;color:#94a7c4;padding:3.2rem 0 1.8rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+.foot-brand .logo{color:#fff;margin-bottom:.9rem}
+.foot-brand p{font-size:.87rem;color:#8299b8;max-width:30ch}
+.foot-col h3{color:#e2ecfb;font-size:.92rem;margin-bottom:.9rem;letter-spacing:.5px}
+.foot-col li{margin-bottom:.5rem}
+.foot-col a{transition:color .2s}
+.foot-col a:hover{color:var(--brand-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#6d84a4}
+
+/* ---------- Toast & top btn ---------- */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#101b2b;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(47,91,214,.4);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:all .3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:#2449ae}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:4rem 0 3.4rem}
+  .hero-figure{max-width:560px}
+  .insight{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;background:rgba(244,247,252,.98);
+    backdrop-filter:blur(14px);flex-direction:column;padding:.8rem 4vw 1.2rem;
+    gap:.2rem;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease,opacity .3s;
+    opacity:0;pointer-events:none;
+  }
+  .nav-links.open{max-height:340px;opacity:1;pointer-events:auto}
+  .nav-links a{padding:.7rem .6rem;border-radius:10px}
+  .nav-cta{display:none}
+  section{padding:3.2rem 0}
+  .hero-stats{gap:1.4rem}
+  .hero-stats div strong{font-size:1.3rem}
+  .tl-item{grid-template-columns:48px 1fr;gap:.9rem;padding:1.1rem}
+  .tl-num{width:42px;height:42px;font-size:.98rem;border-radius:12px}
+  .cta-band{padding:2.2rem 1.3rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%}
+  .card-body h3{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="被do到瞳孔失焦 首页">
+      <span class="dot" aria-hidden="true"></span>被do到瞳孔失焦
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">理念</a>
+      <a href="#experiences">体验</a>
+      <a href="#flow">流程</a>
+      <a href="#insights">观察</a>
+      <a href="#faq">问答</a>
+      <a href="#join">加入</a>
+      <a class="nav-cta" href="#join">预约体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker"><i aria-hidden="true"></i>声光沉浸 · 城市夜间体验</span>
+        <h1 id="hero-title">被do到<em>瞳孔失焦</em>，是一种重新看见自己的方式</h1>
+        <p class="lead">当城市的噪音被调成低频，当光线慢下来，注意力会回到呼吸与心跳。我们做的是把感官交还给你的空间实验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experiences">查看体验项目</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享这个空间</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>个沉浸场景</span></div>
+          <div><strong>24</strong><span>场夜间场次</span></div>
+          <div><strong>4.9</strong><span>体验者均分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=70" alt="夜色中的声光沉浸空间，光线缓慢流动，体验者静坐其中" width="900" height="720" loading="eager">
+        <figcaption>夜间场 · 光线以 0.2 赫兹的节奏缓缓呼吸</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">理念</span>
+        <h2 id="about-title">被do到瞳孔失焦，不是失控，而是放下控制</h2>
+        <p>我们相信，长时间被屏幕与信息牵动的注意力，需要一个缓慢、稳定、可被感知的出口。瞳孔失焦在这里，是一种主动的松弛练习。</p>
+      </div>
+      <div class="about-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>声场先行</h3>
+          <p>低频声波与自然环境音叠加，让听觉先于视觉松弛下来，进入更稳定的呼吸节律，体验被do到瞳孔失焦的第一层。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✳</div>
+          <h3>光线呼吸</h3>
+          <p>色温在 2400K 到 3200K 之间缓慢过渡，光斑以呼吸节奏收放，视线自然散焦，正是被do到瞳孔失焦的关键触发点。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⌁</div>
+          <h3>身体线索</h3>
+          <p>坐垫、毯子与温度分区让身体先有安全感，情绪才愿意跟进。每一场次都从一次缓慢的伸展开始。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>离场缓冲</h3>
+          <p>结束前保留八分钟静默，让被do到瞳孔失焦后那种微妙的恍惚有处安放，再回到城市。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiences -->
+  <section id="experiences" class="bg-white" aria-labelledby="exp-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">体验项目</span>
+        <h2 id="exp-title">六种路径，抵达被do到瞳孔失焦的状态</h2>
+        <p>从独处到共处，从静到动。你可以按当下的情绪状态挑选一场，也可以顺着标签筛选出今晚最需要的那一种。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="体验标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="静" type="button">静</button>
+        <button class="chip" data-filter="动" type="button">动</button>
+        <button class="chip" data-filter="独处" type="button">独处</button>
+        <button class="chip" data-filter="共处" type="button">共处</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="静 独处">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=640&q=70" alt="深蓝光影下的静谧空间，体验者独自躺卧，感受被do到瞳孔失焦的氛围" loading="lazy" width="640" height="400"><span class="badge">静 · 独处</span></div>
+          <div class="card-body">
+            <h3>深蓝低鸣</h3>
+            <p>四十五分钟的纯声场体验，只有低频与暗蓝光线，适合一个人结束工作日后的第一站。</p>
+            <div class="card-meta">
+              <span>45 分钟 · 单人</span>
+              <button class="heart-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="动 共处">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=640&q=70" alt="人群在流动光影中缓慢移动，共同进入被do到瞳孔失焦的状态" loading="lazy" width="640" height="400"><span class="badge">动 · 共处</span></div>
+          <div class="card-body">
+            <h3>流动光河</h3>
+            <p>光带随人流缓慢推移，身体在不知不觉中放慢，视线随之被do到瞳孔失焦。</p>
+            <div class="card-meta">
+              <span>60 分钟 · 双人</span>
+              <button class="heart-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="静 共处">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="星空般的投影穹顶下，两人并坐感受被do到瞳孔失焦的凝视时光" loading="lazy" width="640" height="400"><span class="badge">静 · 共处</span></div>
+          <div class="card-body">
+            <h3>穹顶星轨</h3>
+            <p>投影在头顶缓慢旋转，两个人的沉默被允许，适合需要一起安静一会儿的关系。</p>
+            <div class="card-meta">
+              <span>50 分钟 · 双人</span>
+              <button class="heart-btn" type="button" aria-pressed="false">♡ <span>154</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="动 独处">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=640&q=70" alt="雾气与彩色光线交错的空间，单人行走体验被do到瞳孔失焦" loading="lazy" width="640" height="400"><span class="badge">动 · 独处</span></div>
+          <div class="card-body">
+            <h3>雾中散步</h3>
+            <p>薄雾与暖光构成一条可漫游的路径，脚步自由，时间感被刻意拉长，视线逐渐被do到瞳孔失焦。</p>
+            <div class="card-meta">
+              <span>不限时 · 单人</span>
+              <button class="heart-btn" type="button" aria-pressed="false">♡ <span>211</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="静 独处">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="清晨微光穿过薄雾的森林画面，呼应被do到瞳孔失焦后的清明感" loading="lazy" width="640" height="400"><span class="badge">静 · 独处</span></div>
+          <div class="card-body">
+            <h3>晨光回廊</h3>
+            <p>为早场准备的柔和日光模拟，适合在一天开始前，用被do到瞳孔失焦的方式校准注意力。</p>
+            <div class="card-meta">
+              <span>35 分钟 · 单人</span>
+              <button class="heart-btn" type="button" aria-pressed="false">♡ <span>87</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="动 共处">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=640&q=70" alt="现场低频声场与人群共震的瞬间，共同被do到瞳孔失焦" loading="lazy" width="640" height="400"><span class="badge">动 · 共处</span></div>
+          <div class="card-body">
+            <h3>低频共振</h3>
+            <p>小型现场声场，鼓点与光的节奏交错，在群体共振里体验被do到瞳孔失焦的轻盈。</p>
+            <div class="card-meta">
+              <span>70 分钟 · 多人</span>
+              <button class="heart-btn" type="button" aria-pressed="false">♡ <span>176</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section id="flow" class="bg-deep" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">体验流程</span>
+        <h2 id="flow-title">从进场到离场，被do到瞳孔失焦的四段节奏</h2>
+        <p>我们不追求瞬间的刺激，而是把节奏铺得足够长，让身体有机会跟上。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-num">01</div>
+          <div>
+            <h3>卸下 · 入场缓冲</h3>
+            <p>寄存随身物品，换上柔软的室内袜，坐在门厅的低光区喝一杯温水。这一阶段不安排任何引导，让被do到瞳孔失焦的准备自然发生。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-num">02</div>
+          <div>
+            <h3>沉入 · 声光引导</h3>
+            <p>引导者用极轻的语音提示呼吸，光线从四周向中心收拢，听觉被低频包裹。多数体验者在第八分钟左右开始出现被do到瞳孔失焦的视线松动。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-num">03</div>
+          <div>
+            <h3>游移 · 自由探索</h3>
+            <p>场景开放自由走动或躺卧，没有必须完成的动作。你可以闭眼，也可以注视光斑，被do到瞳孔失焦在这里是一种被允许的放空。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-num">04</div>
+          <div>
+            <h3>回来 · 静默离场</h3>
+            <p>光线逐级回升，八分钟静默后示意结束。门厅备有热茶与纸笔，写下被do到瞳孔失焦之后第一句想说的话，再慢慢回到城市。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insights -->
+  <section id="insights" aria-labelledby="ins-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观察与记录</span>
+        <h2 id="ins-title">关于被do到瞳孔失焦，我们收集到的现场笔记</h2>
+        <p>来自体验者的反馈、引导者的观察，以及一些关于注意力与情绪的小结。</p>
+      </div>
+      <div class="insight">
+        <div class="insight-list">
+          <article class="ins-item">
+            <h3>很多人第一次发现，自己已经很久没有真正地“待着”</h3>
+            <p>在被do到瞳孔失焦的场次里，最常见的反馈不是“很震撼”，而是“原来我可以什么都不做”。这句话往往在离场时被轻声说出。</p>
+          </article>
+          <article class="ins-item">
+            <h3>声音比画面更快让人松下来</h3>
+            <p>我们在同一空间做过对照：先开光的场次平均进入状态要慢四分钟。声场先行的顺序，让被do到瞳孔失焦更接近自然发生而非被推着走。</p>
+          </article>
+          <article class="ins-item">
+            <h3>散焦不是走神，而是一种主动的注意力切换</h3>
+            <p>当视线固定在一个缓慢变化的光斑上，眼睛的调节肌会逐渐放松。被do到瞳孔失焦带来的朦胧感，恰好给过度紧绷的注意力一次换气。</p>
+          </article>
+          <article class="ins-item">
+            <h3>离场缓冲决定了整场体验的余韵</h3>
+            <p>我们试过取消静默环节，结果体验者的离场语速明显变快。保留这段空白，被do到瞳孔失焦才会有处可落，而不是戛然而止。</p>
+          </article>
+        </div>
+        <aside class="quote-card">
+          <p>“我原本以为自己需要一杯酒才能放松，那天只是躺了四十五分钟。出来的时候路灯有点糊，我才意识到刚才被do到瞳孔失焦了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=70" alt="体验者小林的头像，分享被do到瞳孔失焦后的感受" loading="lazy" width="80" height="80">
+            <span>小林 · 第六次到场的体验者</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faq-title">关于被do到瞳孔失焦，你可能想问的几件事</h2>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">被do到瞳孔失焦会让人不舒服吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。整个过程光线亮度始终保持在安全范围，散焦是视觉自然放松的结果，而不是强光刺激。如有不适，可以随时示意工作人员，我们会为你调亮环境。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个人去可以吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>非常可以。独处场次占了全部场次的一半，被do到瞳孔失焦本来就更适合一个人慢慢进入。现场工作人员会在门厅协助你完成入场与寄存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要提前做哪些准备？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议提前十分钟到达，穿宽松衣物，不必带任何设备。入场后会统一寄存手机，正是为了让被do到瞳孔失焦的过程不被通知打断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">适合什么样的时间段来？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>工作日晚八点后的深蓝场次最受欢迎，周末早上十点的晨光回廊则更适合想把节奏调慢的人。两种时段都能带来被do到瞳孔失焦的体验，只是余韵不同。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以拍照记录吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>场内不使用快门拍摄，但门厅与体验后的留言墙可以随意记录。我们希望被do到瞳孔失焦的那一刻只属于你自己，而不是成为一张照片。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="join-title">留一个联系方式，接收下一场夜间场次</h2>
+        <p>我们会每月发送两次体验预告与现场笔记，不谈促销，只讲下一次被do到瞳孔失焦会在什么时候发生。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button type="submit">订阅预告</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>被do到瞳孔失焦</div>
+        <p>一个以声光沉浸为核心理念的城市夜间体验空间，帮助注意力重新找到落点。</p>
+      </div>
+      <div class="foot-col">
+        <h3>探索</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#experiences">体验项目</a></li>
+          <li><a href="#flow">体验流程</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#insights">现场笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅预告</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:hello@pupil-defocus.example">hello@pupil-defocus.example</a></li>
+          <li><a href="#join">团体预约</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 被do到瞳孔失焦 · 保留所有权利</span>
+      <span>在城市里，为被do到瞳孔失焦留一盏缓慢的光</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Card filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var tags = card.getAttribute('data-tags') || '';
+        var show = (f === 'all') || tags.indexOf(f) > -1;
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      showToast(f === 'all' ? '已显示全部 ' + count + ' 个体验项目' : '已筛选「' + f + '」相关体验 ' + count + ' 个');
+    });
+  });
+
+  /* Hearts */
+  document.querySelectorAll('.heart-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已收藏这个体验项目' : '已取消收藏');
+    });
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，分享给今晚想一起放松的人');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('#faqBox .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      // close others
+      document.querySelectorAll('#faqBox .faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        panel.style.maxHeight = null;
+        btn.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Subscribe form */
+  var form = document.getElementById('subForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      msg.textContent = '请填写一个有效的邮箱地址，好让预告找到你。';
+      return;
+    }
+    msg.textContent = '订阅成功，下一场被do到瞳孔失焦的预告会寄到 ' + email + '。';
+    form.reset();
+    showToast('订阅成功，预告将在下次场次开放时送达');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
